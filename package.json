@@ -1,0 +1,17 @@
+{
+  "name": "halosight-website-experiment",
+  "version": "1.0.0",
+  "description": "Experimental static website prototype for a new Halosight messaging flow and page structure.",
+  "main": "content.js",
+  "scripts": {
+    "start": "python3 -m http.server 5175",
+    "check": "node --check script.js && node --check content.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.61.1"
+  }
+}

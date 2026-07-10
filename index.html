@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Halosight Website Experiment</title>
+    <meta
+      name="description"
+      content="Experimental Halosight website prototype for field sales customer conversation capture, CRM updates, ROI proof, and enterprise trust."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Roboto+Slab:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="editor-toolbar" aria-label="Prototype editor">
+      <div class="editor-meta">
+        <strong>Prototype Editor</strong>
+        <span data-editor-status>View mode</span>
+      </div>
+      <button class="editor-button editor-primary" type="button" data-editor-toggle>Edit</button>
+      <button class="editor-button" type="button" data-editor-add-text>Add Text</button>
+      <button class="editor-button" type="button" data-editor-add-image>Add Image</button>
+      <button class="editor-button" type="button" data-editor-save>Save</button>
+      <button class="editor-button" type="button" data-editor-export>Export HTML</button>
+      <button class="editor-button" type="button" data-editor-reset>Reset</button>
+    </aside>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Halosight home">
+        <img src="./assets/halosight-color-logo.png" alt="Halosight" data-edit-image="Header logo" />
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" data-nav></nav>
+    </header>
+
+    <main id="top" data-page></main>
+
+    <footer class="site-footer" data-footer></footer>
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden data-modal>
+      <div class="modal-scrim" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" aria-label="Close" data-close-modal>&times;</button>
+        <p class="section-label">Demo request</p>
+        <h2 id="modal-title">See Halosight in action</h2>
+        <p>Use this local-only form to test the conversion path before wiring a production CRM or marketing automation handoff.</p>
+        <form class="contact-form" data-contact-form>
+          <label>
+            <span>Full name</span>
+            <input name="name" type="text" placeholder="Jordan Lee" required />
+          </label>
+          <label>
+            <span>Work email</span>
+            <input name="email" type="email" placeholder="jordan@company.com" required />
+          </label>
+          <label>
+            <span>Company</span>
+            <input name="company" type="text" placeholder="Acme Distribution" required />
+          </label>
+          <label>
+            <span>What should we focus on?</span>
+            <textarea name="message" rows="4" placeholder="Field visits, CRM write-back, adoption, security..."></textarea>
+          </label>
+          <button class="button button-coral" type="submit">Send Test Request</button>
+          <p class="form-note" data-contact-status>This form is local-only in the prototype.</p>
+        </form>
+      </div>
+    </div>
+
+    <input class="image-picker" type="file" accept="image/*" data-image-picker />
+
+    <script src="./content.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
